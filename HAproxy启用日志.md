@@ -1,4 +1,4 @@
-
+# HAproxy启用日志
 haproxy可以基于rsyslog记录日志到指定的设备
 
 1. 修改haproxy配置文件
